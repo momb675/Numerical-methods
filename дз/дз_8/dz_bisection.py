@@ -31,9 +31,7 @@ def print_journal(journal, title=""):
         print(f"{row['iter']:>3} | {row['a']:>10.6f} | {row['b']:>10.6f} | {row['c']:>10.6f} | {row['f(c)']:>12.3e} | {row['length']:>10.2e}")
 
 # ЗАДАЧА 1. Базовая бисекция
-print("="*60)
 print("ЗАДАЧА 1: f(x) = x^3 - 2x - 5, [2, 3]")
-print("="*60)
 f1 = lambda x: x**3 - 2*x - 5
 print(f"f(2) = {f1(2)}")
 print(f"f(3) = {f1(3)}")
@@ -44,9 +42,8 @@ print(f"\nКорень: {root1:.10f}")
 print(f"|f(root)| = {abs(f1(root1)):.2e} (должно быть < 1e-6)")
 
 # ЗАДАЧА 2. Все корни на отрезке
-print("\n" + "="*60)
+print("\n")
 print("ЗАДАЧА 2: f(x) = x^3 - 4x, [-3, 3]")
-print("="*60)
 f2 = lambda x: x**3 - 4*x
 
 # 1. График (построим таблицу с шагом 0.5 для вывода и сам график)
@@ -87,9 +84,8 @@ except ValueError as e:
     print(f"Ошибка: {e}")
 
 # ЗАДАЧА 3. Влияние точности
-print("\n" + "="*60)
+print("\n")
 print("ЗАДАЧА 3: f(x) = e^x - 3x, [0, 1]")
-print("="*60)
 f3 = lambda x: math.exp(x) - 3*x
 print(f"f(0) = {f3(0):.4f}")
 print(f"f(1) = {f3(1):.4f}")
