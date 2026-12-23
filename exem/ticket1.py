@@ -23,7 +23,7 @@ def ticket1():
     print(f"Абсолютная погрешность округления: Δ = {abs(x - m):.4f}")
     print(f"Относительная погрешность: δ = {abs(x - m) / abs(m) * 100:.2f}%")
 
-    xs = [i * 0.05 for i in range(20, 41)]  # от 1.0 до 2.0
+    xs = [i * 0.05 for i in range(20, 41)] 
     ys = [f(x) for x in xs]
 
     plt.figure(figsize=(8, 5))
